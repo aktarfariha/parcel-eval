@@ -1,6 +1,6 @@
 # parcel-eval
 
-![CI](https://github.com/YOUR-USERNAME/parcel-eval/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/aktarfariha/parcel-eval/actions/workflows/ci.yml/badge.svg)
 
 Honest evaluation tools for land-parcel classification, taken from my GeoAI parcel
 delineation project (Segment Anything Model + Random Forest + active learning).
